@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE: 28/11/2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -12,35 +12,32 @@ To create a 3D model from given orthographic projection.
 
 ## PROCEDURE:
 1.	Open new file and then select sketch icon.
+
 2.	Select the plane for sketching. 
+
 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+<img width="692" height="465" alt="image" src="https://github.com/user-attachments/assets/fe410996-60f1-4ae4-af7f-4732b1bcb814" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+4. Extrude the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+5. create sketch at the back view and create a circle, then extrude.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="687" height="502" alt="image" src="https://github.com/user-attachments/assets/f4869e0a-6694-456f-a640-e3cef7f2ffdb" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+6. create sketch on the right view, draw a circle then cut the volume using extrude.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="947" height="503" alt="image" src="https://github.com/user-attachments/assets/3ec7152e-b8ad-4845-b296-7eec208f7ae5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+7. Finish the sketch and then create drawing
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+<img width="960" height="656" alt="image" src="https://github.com/user-attachments/assets/2669245c-85d8-4187-941f-51c00b7e25d0" />
+
+<img width="1161" height="805" alt="image" src="https://github.com/user-attachments/assets/6938614b-c737-4f62-a084-85d941c44d6f" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
